@@ -1,3 +1,3 @@
 #!/bin/bash
-servis="ssh"
+servis="cron"
 echo "$servis servisi yoxlanılır..."
