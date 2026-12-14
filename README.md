@@ -1,4 +1,4 @@
-# devops-skriptler
+# Server yoxlama skriptləri
 
 Müəllif: Mirmahammad Mammadli
 
