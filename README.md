@@ -21,3 +21,4 @@ cd devops-skriptler
 
 Skripti ise salmaq:
 ./vaxt.sh
+- Tunar bu repoya qosuldu
