@@ -1,5 +1,4 @@
-# Şirkətin DevOps alətləri
-
+# Sirketin DevOps aletleri: server yoxlama skriptleri
 Müəllif: Mirmahammad Mammadli
 
 Repozitoriyadakı skriptlər:
