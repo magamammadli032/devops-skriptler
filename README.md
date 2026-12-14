@@ -1,4 +1,4 @@
-# devops-skriptler
+# Şirkətin DevOps alətləri
 
 Müəllif: Mirmahammad Mammadli
 
