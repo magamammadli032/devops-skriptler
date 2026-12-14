@@ -13,3 +13,11 @@ Repozitoriyadakı skriptlər:
 - yedek.sh
 - yoxla.sh
 - vaxt.sh
+## Istifade
+
+Reponu klonlamaq:
+git clone https://github.com/magamammadli032/devops-skriptler.git
+cd devops-skriptler
+
+Skripti ise salmaq:
+./vaxt.sh
